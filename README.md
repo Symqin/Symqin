@@ -20,8 +20,8 @@ After hours I make [small games in Godot](https://symqin.itch.io/).
 ## Lately on GitHub
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=symqin&amp;disable_animations=true&amp;border_radius=10&amp;background=FFFAF0&amp;border=34262E&amp;stroke=E0CBA4&amp;ring=E2714F&amp;fire=E2714F&amp;currStreakNum=34262E&amp;sideNums=34262E&amp;currStreakLabel=A23C2E&amp;sideLabels=34262E&amp;dates=65505A" width="590" alt="GitHub contribution streak">
-  <picture><source media="(max-width: 1279px)" srcset="img/teto-phone.webp" width="590"><img src="img/teto.webp" width="246" alt="Teto playing the guitar"></picture>
+  <img src="https://streak-stats.demolab.com?user=symqin&amp;disable_animations=true&amp;border_radius=10&amp;background=FFFAF0&amp;border=34262E&amp;stroke=E0CBA4&amp;ring=E2714F&amp;fire=E2714F&amp;currStreakNum=34262E&amp;sideNums=34262E&amp;currStreakLabel=A23C2E&amp;sideLabels=34262E&amp;dates=65505A" width="560" alt="GitHub contribution streak">
+  <picture><source media="(max-width: 1279px)" srcset="img/teto-phone.webp" width="590"><img src="img/teto.webp" width="234" alt="Teto playing the guitar"></picture>
 </p>
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=symqin.symqin&amp;left_color=%2334262e&amp;right_color=%23c4502f" height="24" alt="Profile visitors">
