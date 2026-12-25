@@ -1,108 +1,28 @@
-<div align="center">
-  <img height="150" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbThzMGlpNHIxeDVwOGNtMjhtaTZ1ODNyMjRtN21kNjU1aTg2dGJhZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUEUPd9w4i9uYb5hwe/giphy.gif"  />
-</div>
+<a href="https://symqin.github.io"><picture><source media="(max-width: 600px)" srcset="img/banner-phone.webp" width="1080"><img src="img/banner.webp" width="100%" alt="Syahril Mutaqin, software developer, now deep into IoT. A pencil drawing of a sunny workroom with an ESP32 board on the desk."></picture></a>
 
-###
+Hi, I'm Syahril, or Qin. I study Informatics Engineering at UIN Syarif Hidayatullah Jakarta and build things from the sensor up to the screen: the firmware, the server and the app you hold.
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=symqin.symqin&"  />
-</div>
+**[See my portfolio](https://symqin.github.io)** · [LinkedIn](https://www.linkedin.com/in/syahril-mutaqin/) · [Instagram](https://www.instagram.com/syahril.mutaqin/)
 
-###
+## What I work with
 
-<h2 align="left">hey there 👋</h2>
+<table>
+  <tr><th width="170" align="left">Devices</th><td width="676"><img src="img/esp32.svg" height="44" alt="ESP32"> <img src="https://skillicons.dev/icons?i=arduino,cpp" height="44" alt="Arduino, C++"></td></tr>
+  <tr><th width="170" align="left">Web</th><td width="676"><picture><source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=js%2Creact%2Cnextjs%2Cnodejs%2Cexpress%2Ctailwind&amp;perline=3" width="148"><img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,tailwind" height="44" alt="JavaScript, React, Next.js, Node.js, Express, Tailwind CSS"></picture></td></tr>
+  <tr><th width="170" align="left">Mobile</th><td width="676"><img src="https://skillicons.dev/icons?i=flutter,dart" height="44" alt="Flutter, Dart"></td></tr>
+  <tr><th width="170" align="left">Data and cloud</th><td width="676"><picture><source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=postgres%2Cfirebase%2Csupabase%2Cdocker%2Caws%2Clinux&amp;perline=3" width="148"><img src="https://skillicons.dev/icons?i=postgres,firebase,supabase,docker,aws,linux" height="44" alt="PostgreSQL, Firebase, Supabase, Docker, AWS, Linux"></picture></td></tr>
+  <tr><th width="170" align="left">AI and testing</th><td width="676"><img src="https://skillicons.dev/icons?i=python,fastapi,cypress" height="44" alt="Python, FastAPI, Cypress"></td></tr>
+  <tr><th width="170" align="left">Also</th><td width="676"><img src="https://skillicons.dev/icons?i=git,figma,godot" height="44" alt="Git, Figma, Godot"></td></tr>
+</table>
 
-###
+After hours I make [small games in Godot](https://symqin.itch.io/).
 
-<p align="left">I'm Qin, a passionate developer based in Depok. I love exploring new technologies and building innovative solutions. Let's connect and create something amazing together!</p>
+## Lately on GitHub
 
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">I'm a developer with a keen interest in web and mobile development. Based in Depok, I have a diverse skill set and enjoy tackling challenging projects. I'm continuously learning and growing in the tech space.</p>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/syahril-mutaqin/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/syahril.mutaqin/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-</div>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="40" alt="godot logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="gitlab logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-</div>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" height="40" alt="fedora logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=netlify" height="40" alt="netlify logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="left">
-  <img src="https://streak-stats.demolab.com?user=symqin&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
-
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=symqin&amp;disable_animations=true&amp;border_radius=10&amp;background=FFFAF0&amp;border=34262E&amp;stroke=E0CBA4&amp;ring=E2714F&amp;fire=E2714F&amp;currStreakNum=34262E&amp;sideNums=34262E&amp;currStreakLabel=A23C2E&amp;sideLabels=34262E&amp;dates=65505A" width="590" alt="GitHub contribution streak">
+  <picture><source media="(max-width: 1279px)" srcset="img/teto-phone.webp" width="590"><img src="img/teto.webp" width="246" alt="Teto playing the guitar"></picture>
+</p>
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=symqin.symqin&amp;left_color=%2334262e&amp;right_color=%23c4502f" height="24" alt="Profile visitors">
+</p>
